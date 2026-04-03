@@ -13,9 +13,9 @@ let
 
   centre_x = get_or_default "x" (-0.6) centre;
   centre_y = get_or_default "y" 0.0 centre;
-  resolution_x = get_or_default "x" 60 resolution;
+  resolution_x = get_or_default "x" 80 resolution;
   resolution_y = get_or_default "y" 40 resolution;
-  scale_x = get_or_default "x" 0.04 scale;
+  scale_x = get_or_default "x" 0.03 scale;
   scale_y = get_or_default "y" 0.06 scale;
 
   x_0 = centre_x - resolution_x * scale_x * 0.5;
@@ -30,7 +30,7 @@ let
       remaining_iters,
     }:
     (
-      if z_x * z_x + z_y * z_y > 199 then
+      if z_x * z_x + z_y * z_y > 4 then
         outside_char
       else
 
