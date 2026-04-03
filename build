@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+
+set -e
+nix eval --file wrap_md.nix --write-to README.md
